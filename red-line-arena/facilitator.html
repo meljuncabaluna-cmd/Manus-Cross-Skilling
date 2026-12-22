@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#07111f" />
+    <meta name="description" content="Red Line Arena facilitator dashboard for participant skill reports." />
+    <title>Red Line Arena — Facilitator Dashboard</title>
+    <link rel="icon" href="./public/red-line-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css?v=facilitator-1" />
+  </head>
+  <body>
+    <div class="app-shell facilitator-shell">
+      <a class="skip-link" href="#facilitator-app">Skip to facilitator dashboard</a>
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Return to Red Line Arena">
+          <img class="brand-mark" src="./public/red-line-mark.svg" alt="Red Line Arena shield logo" />
+          <span><strong><span class="brand-red">RED LINE</span> ARENA</strong><small>FACILITATOR CONTROL / REPORTS</small></span>
+        </a>
+        <div class="topbar-actions"><a class="button button-ghost button-small" href="./">Participant game</a></div>
+      </header>
+      <main id="facilitator-app" tabindex="-1"></main>
+      <footer class="site-footer"><span>FACILITATOR VIEW</span><span>Report data is loaded only after authorization.</span></footer>
+    </div>
+    <noscript><div class="noscript">The facilitator dashboard needs JavaScript enabled.</div></noscript>
+    <script type="module" src="./src/facilitator.js?v=facilitator-2"></script>
+  </body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta name="theme-color" content="#07111f" />
+    <meta name="description" content="Red Line Arena is a self-guided customer support QA practice game for preventing Red Line errors." />
+    <title>Red Line Arena — Self-guided QA practice</title>
+    <link rel="icon" href="./public/red-line-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css?v=participant-report-1" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <a class="skip-link" href="#app">Skip to game content</a>
+      <header class="topbar">
+        <a class="brand" href="#dashboard" data-action="dashboard" aria-label="Red Line Arena dashboard">
+          <img class="brand-mark" src="./public/red-line-mark.svg" alt="Red Line Arena shield logo" />
+          <span>
+            <strong><span class="brand-red">RED LINE</span> ARENA</strong>
+            <small>READ / MAP / VERIFY / REPLY</small>
+          </span>
+        </a>
+        <div class="topbar-actions">
+          <div class="top-stat"><span>SHIELD</span><strong id="header-points">0 SP</strong></div>
+          <div class="top-stat amber"><span>LEVEL</span><strong id="header-level">1</strong></div>
+          <button class="button button-ghost button-small" type="button" data-action="dashboard">Dashboard</button>
+        </div>
+      </header>
+      <main id="app" tabindex="-1"></main>
+      <footer class="site-footer"><span>PRIVATE PRACTICE MODE</span><span>Progress stays in this browser.</span></footer>
+    </div>
+    <noscript>
+      <div class="noscript">Red Line Arena needs JavaScript enabled to run the practice missions.</div>
+    </noscript>
+    <script type="module" src="./src/app.js?v=participant-report-2"></script>
+  </body>
+</html>
